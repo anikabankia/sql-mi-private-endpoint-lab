@@ -1,0 +1,20 @@
+DEBUG: cli.azure.cli.core.sdk.policies: Request URL: 'https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/distributedAvailabilityGroups/lab-sql-ag-dag?api-version=2025-08-01-preview'
+DEBUG: cli.azure.cli.core.sdk.policies: Request body:
+DEBUG: cli.azure.cli.core.sdk.policies: Response status: 500
+DEBUG: cli.azure.cli.core.sdk.policies:     'x-ms-request-id': '8ac2df84-0662-4e01-b3b2-791c53f33591'
+DEBUG: cli.azure.cli.core.sdk.policies: {"error":{"code":"InternalServerError","message":"An unexpected error occured while processing the request. Tracking ID: '8ac2df84-0662-4e01-b3b2-791c53f33591'"}}
+DEBUG: cli.azure.cli.core.sdk.policies: Request URL: 'https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/distributedAvailabilityGroups/lab-sql-ag-dag?api-version=2025-08-01-preview'
+DEBUG: cli.azure.cli.core.sdk.policies: Request body:
+DEBUG: cli.azure.cli.core.sdk.policies: Response status: 500
+DEBUG: cli.azure.cli.core.sdk.policies:     'x-ms-request-id': 'b33b9b76-df15-4cc1-b38b-2790a08c932a'
+DEBUG: cli.azure.cli.core.sdk.policies: {"error":{"code":"InternalServerError","message":"An unexpected error occured while processing the request. Tracking ID: 'b33b9b76-df15-4cc1-b38b-2790a08c932a'"}}
+DEBUG: cli.azure.cli.core.sdk.policies: Request URL: 'https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/distributedAvailabilityGroups/lab-sql-ag-dag?api-version=2025-08-01-preview'
+DEBUG: cli.azure.cli.core.sdk.policies: Request body:
+DEBUG: cli.azure.cli.core.sdk.policies: Response status: 500
+DEBUG: cli.azure.cli.core.sdk.policies:     'x-ms-request-id': '2e837f6d-dc51-48ec-8818-402ad966733c'
+DEBUG: cli.azure.cli.core.sdk.policies: {"error":{"code":"InternalServerError","message":"An unexpected error occured while processing the request. Tracking ID: '2e837f6d-dc51-48ec-8818-402ad966733c'"}}
+DEBUG: cli.azure.cli.core.sdk.policies: Request URL: 'https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/distributedAvailabilityGroups/lab-sql-ag-dag?api-version=2025-08-01-preview'
+DEBUG: cli.azure.cli.core.sdk.policies: Request body:
+DEBUG: cli.azure.cli.core.sdk.policies: Response status: 500
+DEBUG: cli.azure.cli.core.sdk.policies:     'x-ms-request-id': 'a851b0f4-176e-4321-9563-7470b183443e'
+DEBUG: cli.azure.cli.core.sdk.policies: {"error":{"code":"InternalServerError","message":"An unexpected error occured while processing the request. Tracking ID: 'a851b0f4-176e-4321-9563-7470b183443e'"}}

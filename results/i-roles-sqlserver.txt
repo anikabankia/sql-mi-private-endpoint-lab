@@ -1,0 +1,4 @@
+server_name|dag|replica_server_name|role_desc|is_local|availability_mode_desc
+-----------|---|-------------------|---------|--------|----------------------
+vm-sql2022-lab|lab-sql-ag-dag|LAB-SQL-AG|PRIMARY|1|SYNCHRONOUS_COMMIT
+vm-sql2022-lab|lab-sql-ag-dag|sqlmi-milink-multidb-lab_AG|SECONDARY|0|SYNCHRONOUS_COMMIT

@@ -1,0 +1,16 @@
+sqlcmd exit: 0
+srv ver
+--- ---
+vm-sql2022-lab Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Windows Server 2022 Datacenter 10.0 <X64> (Build 20348: ) (Hypervisor)
+
+cu v hadr sa
+-- - ---- --
+CU28 16.0.4325.4 1 1
+TraceFlag Status Global Session
+--------- ------ ------ -------
+1800 1 1 0
+9567 1 1 0
+

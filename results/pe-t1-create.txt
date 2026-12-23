@@ -1,0 +1,5 @@
+10.60.2.4
+{
+  "nicIp": "/subscriptions/<subscription-id>/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Network/networkInterfaces/pe-sqlmi-lab.nic.1dfb7dbb-5113-47a2-9465-66ec76ec7b07",
+  "state": "Approved"
+}

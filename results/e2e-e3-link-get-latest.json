@@ -1,0 +1,1 @@
+ERROR: Not Found({"error":{"code":"ResourceNotFound","message":"The requested resource of type 'Microsoft.Sql/managedInstances/distributedAvailabilityGroups' with name 'pe-e2e-dag' was not found."}})

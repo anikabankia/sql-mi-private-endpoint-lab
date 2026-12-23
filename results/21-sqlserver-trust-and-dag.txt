@@ -1,0 +1,13 @@
+Changed database context to 'master'.
+name|subject|issuer_name|expiry_date|pvt_key_encryption_type_desc
+----|-------|-----------|-----------|----------------------------
+Cert_vm-sql2022-lab_endpoint|Certificate for Cert_vm-sql2022-lab_endpoint|Certificate for Cert_vm-sql2022-lab_endpoint|2030-12-31 00:00:00.000|ENCRYPTED_BY_MASTER_KEY
+sqlmi-milink-multidb-lab.bc3880553191.database.windows.net|US, WA, Redmond, Microsoft Corporation, bc3880553191.database.windows.net|US, Microsoft Corporation, Microsoft TLS G2 RSA CA OCSP 04|2027-06-06 22:17:30.000|NO_PRIVATE_KEY
+DigiCert Global Root G2|US, DigiCert Inc, www.digicert.com, DigiCert Global Root G2|US, DigiCert Inc, www.digicert.com, DigiCert Global Root G2|2038-01-15 12:00:00.000|NO_PRIVATE_KEY
+Microsoft RSA Root Certificate Authority 2017|US, Microsoft Corporation, Microsoft RSA Root Certificate Authority 2017|US, Microsoft Corporation, Microsoft RSA Root Certificate Authority 2017|2042-07-18 23:00:23.000|NO_PRIVATE_KEY
+DigiCert Global Root CA|US, DigiCert Inc, www.digicert.com, DigiCert Global Root CA|US, DigiCert Inc, www.digicert.com, DigiCert Global Root CA|2031-11-10 00:00:00.000|NO_PRIVATE_KEY
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+name|group_id|is_distributed|cluster_type_desc
+----|--------|--------------|-----------------
+LAB-SQL-AG|4C93D6C5-0101-A24E-EFAA-D9C17EDDEE13|0|none
+lab-sql-ag-dag|0145A333-1730-41EA-F969-C85FAC219D31|1|none

@@ -1,0 +1,29 @@
+== BEFORE ==
+name|replica_server_name|availability_mode_desc
+----|-------------------|----------------------
+lab-sql-ag-dag|LAB-SQL-AG|ASYNCHRONOUS_COMMIT
+lab-sql-ag-dag|sqlmi-milink-multidb-lab_AG|ASYNCHRONOUS_COMMIT
+== MODIFY with correct MI AG name ==
+error_after_modify
+------------------
+0
+== AFTER (customer confirmation query) ==
+name|replica_server_name|availability_mode_desc
+----|-------------------|----------------------
+lab-sql-ag-dag|LAB-SQL-AG|SYNCHRONOUS_COMMIT
+lab-sql-ag-dag|sqlmi-milink-multidb-lab_AG|SYNCHRONOUS_COMMIT
+== AFTER: internal per-database replicas (do they inherit the mode?) ==
+internal_group_name|replica_server_name|availability_mode_desc|endpoint_url
+-------------------|-------------------|----------------------|------------
+825A97C2-0AB8-A0B8-D6EF-5F2D022A4495|0F27CD2B-C368-1B4F-86F3-241398F3B005|SYNCHRONOUS_COMMIT|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[LabDB02]
+825A97C2-0AB8-A0B8-D6EF-5F2D022A4495|LAB-SQL-AG|SYNCHRONOUS_COMMIT|TCP://10.60.1.10:5022
+828E1766-98A6-57FB-3BDE-8D0952F100A2|145F560E-C991-8A3A-14D9-AB0D20AE61AD|SYNCHRONOUS_COMMIT|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[LabDB01]
+828E1766-98A6-57FB-3BDE-8D0952F100A2|LAB-SQL-AG|SYNCHRONOUS_COMMIT|TCP://10.60.1.10:5022
+6473228C-61AE-3C62-3692-A8F31619335D|B9780E00-604F-4CC5-3623-DD01ADBADB36|SYNCHRONOUS_COMMIT|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[LabDB03]
+6473228C-61AE-3C62-3692-A8F31619335D|LAB-SQL-AG|SYNCHRONOUS_COMMIT|TCP://10.60.1.10:5022
+== AFTER: per-db link state ==
+db|group_id|synchronization_state_desc|synchronization_health_desc|is_commit_participant
+--|--------|--------------------------|---------------------------|---------------------
+LabDB01|E0B49B98-4DA2-AD4F-2069-C9A56B126D66|SYNCHRONIZED|HEALTHY|1
+LabDB02|533C1D3B-BB24-2871-73E3-5749BCDA7C7E|SYNCHRONIZED|HEALTHY|1
+LabDB03|B1DE55BE-A115-E1A7-C05B-E4776F2354EE|SYNCHRONIZED|HEALTHY|1

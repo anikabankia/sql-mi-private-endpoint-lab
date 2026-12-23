@@ -1,0 +1,15 @@
+{
+  "distributedAvailabilityGroupId": "158044e7-20f0-4f6c-8d8b-aabad65d6c4d",
+  "distributedAvailabilityGroupName": "lab-sql-ag-dag",
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/distributedAvailabilityGroups/lab-sql-ag-dag",
+  "instanceAvailabilityGroupName": "sqlmi-milink-multidb-lab_AG",
+  "instanceLinkRole": "Secondary",
+  "linkMode": "MultiDatabase",
+  "name": "lab-sql-ag-dag",
+  "partnerAvailabilityGroupName": "LAB-SQL-AG",
+  "partnerEndpoint": "TCP://10.60.1.10:5022",
+  "partnerLinkRole": "Primary",
+  "resourceGroup": "rg-milink-multidb-lab",
+  "seedingMode": "Automatic",
+  "type": "Microsoft.Sql/managedInstances/distributedAvailabilityGroups"
+}

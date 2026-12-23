@@ -1,0 +1,8 @@
+hosts entries for sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:
+
+Name                                                  IPAddress
+----                                                  ---------
+tr46429.centralus1-a.worker.vnet.database.windows.net 10.60.0.9
+
+
+

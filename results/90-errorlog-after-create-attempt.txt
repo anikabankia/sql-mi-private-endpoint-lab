@@ -1,0 +1,28 @@
+LogDate|ProcessInfo|Text
+-------|-----------|----
+2026-12-08 22:44:07.000|Server|Logging SQL Server messages in file 'C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\Log\ERRORLOG'.
+2026-12-08 22:44:07.000|Server|Registry startup parameters: 
+	 -d C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\DATA\master.mdf
+	 -e C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\Log\ERRORLOG
+	 -l C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQL
+2026-12-08 22:44:07.000|Server|Detected 16378 MB of RAM, 14783 MB of available memory, 17788 MB of available page file. This is an informational message; no user action is required.
+2026-12-08 22:44:07.120|Server|The maximum number of dedicated administrator connections for this instance is '1'
+2026-12-08 22:44:07.420|spid19s|SQL Trace ID 1 was started by login "sa".
+2026-12-08 22:44:07.500|spid23s|A self-generated certificate was successfully loaded for encryption.
+2026-12-08 22:44:07.500|spid23s|Server local connection provider is ready to accept connection on [ \\.\pipe\SQLLocal\MSSQLSERVER ].
+2026-12-08 22:44:07.500|spid23s|Server local connection provider is ready to accept connection on [ \\.\pipe\sql\query ].
+2026-12-08 22:44:07.500|Server|Dedicated admin connection support was established for listening locally on port 1434.
+2026-12-08 22:44:07.510|spid23s|Server local connection provider is ready to accept connection on [ \\.\pipe\sqlsatellitelaunch ].
+2026-12-08 22:44:07.510|spid23s|Resource governor reconfiguration encountered an issue (HRESULT code : 0x80070002, reason: Construction of Launchpad Connection failed), while sending active external resource pool ids to launchpad. This will not fail reconfigure.
+2026-12-08 22:44:07.510|spid23s|SQL Server is now ready for client connections. This is an informational message; no user action is required.
+2026-12-08 22:44:07.600|spid31s|Always On: The availability replica manager is starting. This is an informational message only. No user action is required.
+2026-12-08 22:44:07.600|spid31s|Always On: The availability replica manager is waiting for the instance of SQL Server to allow client connections. This is an informational message only. No user action is required.
+2026-12-08 22:44:08.000|spid31s|The Service Broker endpoint is in disabled or stopped state.
+2026-12-08 22:44:08.000|spid31s|The Database Mirroring endpoint is in disabled or stopped state.
+2026-12-08 22:45:14.820|spid75|The Database Mirroring endpoint is now listening for connections.
+2026-12-08 22:45:14.820|spid75|Database mirroring has been enabled on this instance of SQL Server.
+2026-12-08 22:45:17.360|spid75|The state of the local availability replica in availability group 'LAB-SQL-AG' has changed from 'NOT_AVAILABLE' to 'RESOLVING_NORMAL'.  The state changed because the local availability replica is joining the availability group.  For more information, see t
+2026-12-08 22:45:17.360|spid75|Always On: The local replica of availability group 'LAB-SQL-AG' is preparing to transition to the primary role. This is an informational message only. No user action is required.
+2026-12-08 22:45:17.370|spid75|The state of the local availability replica in availability group 'LAB-SQL-AG' has changed from 'RESOLVING_NORMAL' to 'PRIMARY_PENDING'.  The state changed because the availability group is coming online.  For more information, see the SQL Server error log
+2026-12-08 22:45:17.380|Server|The state of the local availability replica in availability group 'LAB-SQL-AG' has changed from 'PRIMARY_PENDING' to 'PRIMARY_NORMAL'.  The state changed because the local replica has completed processing Online command from Windows Server Failover Cluster
+2026-12-08 22:52:45.670|spid51|The state of the local availability replica in availability group 'LAB-SQL-AG' has changed from 'PRIMARY_NORMAL' to 'GLOBAL_PRIMARY'.  The state changed because the local availability group is joining a distributed availability group as primary role.  For 

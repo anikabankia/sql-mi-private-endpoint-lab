@@ -1,0 +1,12 @@
+server_name|captured_at
+-----------|-----------
+vm-sql2022-lab|2026-12-23 01:54:56.3606113
+== Connections on the database mirroring endpoint ==
+session_id|connect_time|net_transport|client_net_address|client_tcp_port|local_net_address|local_tcp_port|endpoint_name
+----------|------------|-------------|------------------|---------------|-----------------|--------------|-------------
+NULL|2026-12-23 01:31:50.647|TCP|10.60.0.13|39576|10.60.1.10|5022|database_mirroring_endpoint
+== DAG replicas and endpoint URLs ==
+name|replica_server_name|endpoint_url|connected_state_desc|last_connect_error_number|last_connect_error_description|last_connect_error_timestamp
+----|-------------------|------------|--------------------|-------------------------|------------------------------|----------------------------
+lab-sql-ag-dag|LAB-SQL-AG|TCP://10.60.1.10:5022|CONNECTED|NULL|NULL|NULL
+lab-sql-ag-dag|sqlmi-milink-multidb-lab_AG|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[managed_model]|CONNECTED|NULL|NULL|NULL

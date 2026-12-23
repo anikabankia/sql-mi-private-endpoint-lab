@@ -1,0 +1,10 @@
+MI FQDN (resolves via hosts)   sqlmi-milink-multidb-lab.bc3880553191.database.windows.net (10.60.2.4) port 1433 : TcpTestSucceeded=True
+MI FQDN (resolves via hosts)   sqlmi-milink-multidb-lab.bc3880553191.database.windows.net (10.60.2.4) port 5022 : TcpTestSucceeded=False
+MI FQDN (resolves via hosts)   sqlmi-milink-multidb-lab.bc3880553191.database.windows.net (10.60.2.4) port 11002: TcpTestSucceeded=False
+private endpoint IP            10.60.2.4 (10.60.2.4)                                          port 1433 : TcpTestSucceeded=True
+private endpoint IP            10.60.2.4 (10.60.2.4)                                          port 5022 : TcpTestSucceeded=False
+private endpoint IP            10.60.2.4 (10.60.2.4)                                          port 11002: TcpTestSucceeded=False
+MI node IP (direct)            10.60.0.13 (10.60.0.13)                                        port 1433 : TcpTestSucceeded=False
+MI node IP (direct)            10.60.0.13 (10.60.0.13)                                        port 5022 : TcpTestSucceeded=False
+MI node IP (direct)            10.60.0.13 (10.60.0.13)                                        port 11002: TcpTestSucceeded=False
+

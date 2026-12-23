@@ -1,0 +1,4 @@
+  "isGeneralPurposeV2": true,
+  "pricingModel": "Regular",
+  "state": "Ready",
+  "vCores": 4,

@@ -1,0 +1,161 @@
+===== @@SERVERNAME / @@VERSION =====
+server_name|version|captured_utc
+-----------|-------|------------
+sqlmi-milink-multidb-lab.bc3880553191.database.windows.net|Microsoft SQL Azure (RTM) - 12.0.2000.8 
+	Nov  2 2026 03:44:38 
+	Copyright (C) 2022 Microsoft Corporation
+|2026-12-08 23:10:33.5030844
+===== sys.availability_groups =====
+group_id|name|resource_id|resource_group_id|failure_condition_level|health_check_timeout|automated_backup_preference|automated_backup_preference_desc|version|basic_features|dtc_support|db_failover|is_distributed|cluster_type|cluster_type_desc|required_synchronized_secondaries_to_commit|sequence_number|is_contained
+--------|----|-----------|-----------------|-----------------------|--------------------|---------------------------|--------------------------------|-------|--------------|-----------|-----------|--------------|------------|-----------------|-------------------------------------------|---------------|------------
+421A6435-3E1D-4D1B-AE58-C405F2521093|sqlmi-milink-multidb-lab_AG|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|0|1|none|NULL|NULL|NULL
+0145A333-1730-41EA-F969-C85FAC219D31|lab-sql-ag-dag|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|1|1|none|NULL|NULL|NULL
+===== sys.availability_replicas =====
+replica_id|group_id|replica_metadata_id|replica_server_name|owner_sid|endpoint_url|availability_mode|availability_mode_desc|failover_mode|failover_mode_desc|session_timeout|primary_role_allow_connections|primary_role_allow_connections_desc|secondary_role_allow_connections|secondary_role_allow_connections_desc|create_date|modify_date|backup_priority|read_only_routing_url|seeding_mode|seeding_mode_desc|read_write_routing_url
+----------|--------|-------------------|-------------------|---------|------------|-----------------|----------------------|-------------|------------------|---------------|------------------------------|-----------------------------------|--------------------------------|-------------------------------------|-----------|-----------|---------------|---------------------|------------|-----------------|----------------------
+6F98B684-2175-40B1-B22D-BF2C2CE12FFC|421A6435-3E1D-4D1B-AE58-C405F2521093|NULL|F36649C6C926|NULL|tcp://10.60.0.13:11002|1|SYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|1|READ_ONLY|NULL|NULL|0|NULL|0|AUTOMATIC|NULL
+045F8CF2-AC15-0CD6-74B3-B12DA090496E|0145A333-1730-41EA-F969-C85FAC219D31|NULL|sqlmi-milink-multidb-lab_AG|NULL|tcp://10.60.0.13:11002|0|ASYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL
+61D8B150-5ACF-3B84-6DFF-B019DB2A2D8C|0145A333-1730-41EA-F969-C85FAC219D31|NULL|LAB-SQL-AG|NULL|TCP://10.60.1.10:5022|0|ASYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL
+===== sys.dm_hadr_availability_replica_states =====
+replica_id|group_id|is_local|role|role_desc|operational_state|operational_state_desc|connected_state|connected_state_desc|recovery_health|recovery_health_desc|synchronization_health|synchronization_health_desc|last_connect_error_number|last_connect_error_description|last_connect_error_timestamp|write_lease_remaining_ticks|current_configuration_commit_start_time_utc|is_internal
+----------|--------|--------|----|---------|-----------------|----------------------|---------------|--------------------|---------------|--------------------|----------------------|---------------------------|-------------------------|------------------------------|----------------------------|---------------------------|-------------------------------------------|-----------
+6F98B684-2175-40B1-B22D-BF2C2CE12FFC|421A6435-3E1D-4D1B-AE58-C405F2521093|1|1|PRIMARY|NULL|NULL|1|CONNECTED|1|ONLINE|2|HEALTHY|NULL|NULL|NULL|NULL|NULL|0
+045F8CF2-AC15-0CD6-74B3-B12DA090496E|0145A333-1730-41EA-F969-C85FAC219D31|1|2|SECONDARY|NULL|NULL|1|CONNECTED|1|ONLINE|2|HEALTHY|NULL|NULL|NULL|NULL|NULL|0
+3E4AF8C1-6336-4518-8ECB-89AD05C56AAA|B9125A08-D630-4003-82D3-97F7CCEECF28|1|1|PRIMARY|NULL|NULL|1|CONNECTED|1|ONLINE|2|HEALTHY|NULL|NULL|NULL|NULL|NULL|1
+0C8A855E-CDDA-0DCA-30CB-93A501BF1009|533C1D3B-BB24-2871-73E3-5749BCDA7C7E|1|2|SECONDARY|NULL|NULL|1|CONNECTED|1|ONLINE|2|HEALTHY|NULL|NULL|NULL|NULL|NULL|1
+8FA86B45-676A-4685-8C05-0305E573A88E|A0C0A291-1241-4D29-B973-B73767B1DC82|1|1|PRIMARY|NULL|NULL|1|CONNECTED|1|ONLINE|2|HEALTHY|NULL|NULL|NULL|NULL|NULL|1
+F79FCBD3-31E1-4FFE-ECC7-FA7D6E7D1D09|B1DE55BE-A115-E1A7-C05B-E4776F2354EE|1|2|SECONDARY|NULL|NULL|1|CONNECTED|1|ONLINE|2|HEALTHY|NULL|NULL|NULL|NULL|NULL|1
+3F92D338-90DB-4D0B-9B0C-22774B5FD286|5B42CA6F-7A10-4241-A089-CBFC37796002|1|1|PRIMARY|NULL|NULL|1|CONNECTED|1|ONLINE|2|HEALTHY|NULL|NULL|NULL|NULL|NULL|1
+554934B2-1D2E-87E4-B98F-CCCF31D5AAE3|E0B49B98-4DA2-AD4F-2069-C9A56B126D66|1|2|SECONDARY|NULL|NULL|1|CONNECTED|1|ONLINE|2|HEALTHY|NULL|NULL|NULL|NULL|NULL|1
+===== sys.dm_hadr_availability_group_states =====
+group_id|primary_replica|primary_recovery_health|primary_recovery_health_desc|secondary_recovery_health|secondary_recovery_health_desc|synchronization_health|synchronization_health_desc
+--------|---------------|-----------------------|----------------------------|-------------------------|------------------------------|----------------------|---------------------------
+421A6435-3E1D-4D1B-AE58-C405F2521093|F36649C6C926|1|ONLINE|NULL|NULL|2|HEALTHY
+0145A333-1730-41EA-F969-C85FAC219D31|sqlmi-milink-multidb-lab_AG|1|ONLINE|NULL|NULL|0|NOT_HEALTHY
+B9125A08-D630-4003-82D3-97F7CCEECF28|F36649C6C926|1|ONLINE|NULL|NULL|2|HEALTHY
+533C1D3B-BB24-2871-73E3-5749BCDA7C7E|LAB-SQL-AG|NULL|NULL|1|ONLINE|2|HEALTHY
+A0C0A291-1241-4D29-B973-B73767B1DC82|F36649C6C926|1|ONLINE|NULL|NULL|2|HEALTHY
+B1DE55BE-A115-E1A7-C05B-E4776F2354EE|LAB-SQL-AG|NULL|NULL|1|ONLINE|2|HEALTHY
+5B42CA6F-7A10-4241-A089-CBFC37796002|F36649C6C926|1|ONLINE|NULL|NULL|2|HEALTHY
+E0B49B98-4DA2-AD4F-2069-C9A56B126D66|LAB-SQL-AG|NULL|NULL|1|ONLINE|2|HEALTHY
+===== sys.availability_databases_cluster =====
+group_id|group_database_id|database_name|truncation_lsn
+--------|-----------------|-------------|--------------
+===== sys.dm_hadr_database_replica_states (all columns) =====
+db_name|database_id|group_id|replica_id|group_database_id|is_local|is_primary_replica|synchronization_state|synchronization_state_desc|is_commit_participant|synchronization_health|synchronization_health_desc|database_state|database_state_desc|is_suspended|suspend_reason|suspend_reason_desc|recovery_lsn|truncation_lsn|last_sent_lsn|last_sent_time|last_received_lsn|last_received_time|last_hardened_lsn|last_hardened_time|last_redone_lsn|last_redone_time|log_send_queue_size|log_send_rate|redo_queue_size|redo_rate|filestream_send_rate|end_of_log_lsn|last_commit_lsn|last_commit_time|low_water_mark_for_ghosts|secondary_lag_seconds|quorum_commit_lsn|quorum_commit_time|is_internal
+-------|-----------|--------|----------|-----------------|--------|------------------|---------------------|--------------------------|---------------------|----------------------|---------------------------|--------------|-------------------|------------|--------------|-------------------|------------|--------------|-------------|--------------|-----------------|------------------|-----------------|------------------|---------------|----------------|-------------------|-------------|---------------|---------|--------------------|--------------|---------------|----------------|-------------------------|---------------------|-----------------|------------------|-----------
+msdb|4|0543A615-0AD0-4B15-A78E-8EE060BCB115|16DAB0DE-6AB5-4730-A095-6FE0945DE691|0543A615-0AD0-4B15-A78E-8EE060BCB115|1|1|2|SYNCHRONIZED|1|2|HEALTHY|0|ONLINE|0|NULL|NULL|4294967295429496729500001|88000000017600002|NULL|NULL|NULL|NULL|88000000024000001|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|88000000024000001|88000000020800008|2026-12-08 22:46:06.933|5969|NULL|88000000019200022|2026-12-08 22:42:41.273|0
+LabDB01|5|5B42CA6F-7A10-4241-A089-CBFC37796002|3F92D338-90DB-4D0B-9B0C-22774B5FD286|5B42CA6F-7A10-4241-A089-CBFC37796002|1|1|2|SYNCHRONIZED|1|2|HEALTHY|0|ONLINE|0|NULL|NULL|39000000184000001|39000000001600001|NULL|NULL|1|2026-12-08 23:07:22.223|39000000184000001|2026-12-08 23:07:22.223|39000000183200001|2026-12-08 23:07:20.643|0|0|0|5500|0|39000000183200001|0|NULL|NULL|NULL|NULL|NULL|1
+LabDB02|6|B9125A08-D630-4003-82D3-97F7CCEECF28|3E4AF8C1-6336-4518-8ECB-89AD05C56AAA|B9125A08-D630-4003-82D3-97F7CCEECF28|1|1|2|SYNCHRONIZED|1|2|HEALTHY|0|ONLINE|0|NULL|NULL|39000000160000001|39000000001600001|NULL|NULL|1|2026-12-08 23:07:20.347|39000000160000001|2026-12-08 23:07:20.347|39000000159200001|2026-12-08 23:07:19.660|0|0|0|2181|0|39000000159200001|0|NULL|NULL|NULL|NULL|NULL|1
+LabDB03|7|A0C0A291-1241-4D29-B973-B73767B1DC82|8FA86B45-676A-4685-8C05-0305E573A88E|A0C0A291-1241-4D29-B973-B73767B1DC82|1|1|2|SYNCHRONIZED|1|2|HEALTHY|0|ONLINE|0|NULL|NULL|39000000160000001|39000000001600001|NULL|NULL|1|2026-12-08 23:07:17.367|39000000160000001|2026-12-08 23:07:17.367|39000000159200001|2026-12-08 23:07:16.643|0|8000|0|1142|0|39000000159200001|0|NULL|NULL|NULL|NULL|NULL|1
+model|32760|421A6435-3E1D-4D1B-AE58-C405F2521093|6F98B684-2175-40B1-B22D-BF2C2CE12FFC|421A6435-3E1D-4D1B-AE58-C405F2521093|1|1|2|SYNCHRONIZED|1|2|HEALTHY|0|ONLINE|0|NULL|NULL|4294967295429496729500001|42000000025600003|NULL|NULL|NULL|NULL|42000000080000001|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|42000000079200001|42000000076000008|2026-12-08 22:46:06.943|995|NULL|42000000072800024|2026-12-08 22:42:47.010|0
+master|32763|DDD46394-9FB7-448C-B799-F52DFAEBAA68|A1E09EFA-EB8E-45B9-9FA6-E8D6C6FDBB35|DDD46394-9FB7-448C-B799-F52DFAEBAA68|1|1|2|SYNCHRONIZED|1|2|HEALTHY|0|ONLINE|0|NULL|NULL|4294967295429496729500001|229000000063200004|NULL|NULL|NULL|NULL|230000000016800001|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|230000000016800001|230000000014400040|2026-12-08 23:10:05.170|10940|NULL|230000000014400040|2026-12-08 23:10:05.170|0
+===== sys.dm_hadr_database_replica_cluster_states =====
+replica_id|group_database_id|database_name|is_failover_ready|is_pending_secondary_suspend|is_database_joined|recovery_lsn|truncation_lsn
+----------|-----------------|-------------|-----------------|----------------------------|------------------|------------|--------------
+3E4AF8C1-6336-4518-8ECB-89AD05C56AAA|B9125A08-D630-4003-82D3-97F7CCEECF28|LabDB02|0|0|0|NULL|NULL
+8FA86B45-676A-4685-8C05-0305E573A88E|A0C0A291-1241-4D29-B973-B73767B1DC82|LabDB03|0|0|0|NULL|NULL
+3F92D338-90DB-4D0B-9B0C-22774B5FD286|5B42CA6F-7A10-4241-A089-CBFC37796002|LabDB01|0|0|0|NULL|NULL
+===== sys.dm_hadr_internal_availability_groups (documented in extend-availability-group) =====
+distributed_availability_group_id|group_id|name|resource_id|resource_group_id|failure_condition_level|health_check_timeout|automated_backup_preference|automated_backup_preference_desc|version|basic_features|dtc_support|db_failover|is_distributed|cluster_type|cluster_type_desc|required_synchronized_secondaries_to_commit|sequence_number|is_contained|group_database_id
+---------------------------------|--------|----|-----------|-----------------|-----------------------|--------------------|---------------------------|--------------------------------|-------|--------------|-----------|-----------|--------------|------------|-----------------|-------------------------------------------|---------------|------------|-----------------
+0145A333-1730-41EA-F969-C85FAC219D31|B9125A08-D630-4003-82D3-97F7CCEECF28|0F27CD2B-C368-1B4F-86F3-241398F3B005|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|0|1|none|NULL|NULL|NULL|NULL
+0145A333-1730-41EA-F969-C85FAC219D31|533C1D3B-BB24-2871-73E3-5749BCDA7C7E|825A97C2-0AB8-A0B8-D6EF-5F2D022A4495|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|1|1|none|NULL|NULL|NULL|B9125A08-D630-4003-82D3-97F7CCEECF28
+0145A333-1730-41EA-F969-C85FAC219D31|A0C0A291-1241-4D29-B973-B73767B1DC82|B9780E00-604F-4CC5-3623-DD01ADBADB36|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|0|1|none|NULL|NULL|NULL|NULL
+0145A333-1730-41EA-F969-C85FAC219D31|B1DE55BE-A115-E1A7-C05B-E4776F2354EE|6473228C-61AE-3C62-3692-A8F31619335D|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|1|1|none|NULL|NULL|NULL|A0C0A291-1241-4D29-B973-B73767B1DC82
+0145A333-1730-41EA-F969-C85FAC219D31|5B42CA6F-7A10-4241-A089-CBFC37796002|145F560E-C991-8A3A-14D9-AB0D20AE61AD|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|0|1|none|NULL|NULL|NULL|NULL
+0145A333-1730-41EA-F969-C85FAC219D31|E0B49B98-4DA2-AD4F-2069-C9A56B126D66|828E1766-98A6-57FB-3BDE-8D0952F100A2|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|NULL|1|1|none|NULL|NULL|NULL|5B42CA6F-7A10-4241-A089-CBFC37796002
+===== sys.dm_hadr_internal_availability_replicas =====
+replica_id|group_id|replica_metadata_id|replica_server_name|owner_sid|endpoint_url|availability_mode|availability_mode_desc|failover_mode|failover_mode_desc|session_timeout|primary_role_allow_connections|primary_role_allow_connections_desc|secondary_role_allow_connections|secondary_role_allow_connections_desc|create_date|modify_date|backup_priority|read_only_routing_url|seeding_mode|seeding_mode_desc|read_write_routing_url|distributed_availability_group_replica_id
+----------|--------|-------------------|-------------------|---------|------------|-----------------|----------------------|-------------|------------------|---------------|------------------------------|-----------------------------------|--------------------------------|-------------------------------------|-----------|-----------|---------------|---------------------|------------|-----------------|----------------------|-----------------------------------------
+3E4AF8C1-6336-4518-8ECB-89AD05C56AAA|B9125A08-D630-4003-82D3-97F7CCEECF28|NULL|F36649C6C926|NULL|tcp://10.60.0.13:11002|1|SYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|NULL
+0C8A855E-CDDA-0DCA-30CB-93A501BF1009|533C1D3B-BB24-2871-73E3-5749BCDA7C7E|NULL|0F27CD2B-C368-1B4F-86F3-241398F3B005|NULL|tcp://10.60.0.13:11002|0|ASYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|045F8CF2-AC15-0CD6-74B3-B12DA090496E
+95A5C9AA-F735-4EB7-EC80-FBB482117D2A|533C1D3B-BB24-2871-73E3-5749BCDA7C7E|NULL|LAB-SQL-AG|NULL|TCP://10.60.1.10:5022|0|ASYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|61D8B150-5ACF-3B84-6DFF-B019DB2A2D8C
+8FA86B45-676A-4685-8C05-0305E573A88E|A0C0A291-1241-4D29-B973-B73767B1DC82|NULL|F36649C6C926|NULL|tcp://10.60.0.13:11002|1|SYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|NULL
+F79FCBD3-31E1-4FFE-ECC7-FA7D6E7D1D09|B1DE55BE-A115-E1A7-C05B-E4776F2354EE|NULL|B9780E00-604F-4CC5-3623-DD01ADBADB36|NULL|tcp://10.60.0.13:11002|0|ASYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|045F8CF2-AC15-0CD6-74B3-B12DA090496E
+A05DAF9C-1BBC-321B-7679-A4C880184D2B|B1DE55BE-A115-E1A7-C05B-E4776F2354EE|NULL|LAB-SQL-AG|NULL|TCP://10.60.1.10:5022|0|ASYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|61D8B150-5ACF-3B84-6DFF-B019DB2A2D8C
+3F92D338-90DB-4D0B-9B0C-22774B5FD286|5B42CA6F-7A10-4241-A089-CBFC37796002|NULL|F36649C6C926|NULL|tcp://10.60.0.13:11002|1|SYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|NULL
+554934B2-1D2E-87E4-B98F-CCCF31D5AAE3|E0B49B98-4DA2-AD4F-2069-C9A56B126D66|NULL|145F560E-C991-8A3A-14D9-AB0D20AE61AD|NULL|tcp://10.60.0.13:11002|0|ASYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|045F8CF2-AC15-0CD6-74B3-B12DA090496E
+3A313277-534F-403F-8479-B2AC40092A03|E0B49B98-4DA2-AD4F-2069-C9A56B126D66|NULL|LAB-SQL-AG|NULL|TCP://10.60.1.10:5022|0|ASYNCHRONOUS_COMMIT|0|AUTOMATIC|0|2|ALL|2|ALL|NULL|NULL|0|NULL|0|AUTOMATIC|NULL|61D8B150-5ACF-3B84-6DFF-B019DB2A2D8C
+===== Any system object whose name mentions internal/hadr/milink (discovery) =====
+s|name|type_desc
+-|----|---------
+sys|availability_databases_cluster|VIEW
+sys|availability_group_listener_ip_addresses|VIEW
+sys|availability_group_listeners|VIEW
+sys|availability_groups|VIEW
+sys|availability_groups_cluster|VIEW
+sys|availability_read_only_routing_lists|VIEW
+sys|availability_replicas|VIEW
+sys|dm_hadr_ag_threads|VIEW
+sys|dm_hadr_auto_page_repair|VIEW
+sys|dm_hadr_availability_group_states|VIEW
+sys|dm_hadr_availability_replica_cluster_nodes|VIEW
+sys|dm_hadr_availability_replica_cluster_states|VIEW
+sys|dm_hadr_availability_replica_states|VIEW
+sys|dm_hadr_cached_database_replica_states|VIEW
+sys|dm_hadr_cached_replica_states|VIEW
+sys|dm_hadr_cluster|VIEW
+sys|dm_hadr_cluster_members|VIEW
+sys|dm_hadr_cluster_networks|VIEW
+sys|dm_hadr_database_replica_cluster_states|VIEW
+sys|dm_hadr_database_replica_states|VIEW
+sys|dm_hadr_db_threads|VIEW
+sys|dm_hadr_fabric_application_health_states|VIEW
+sys|dm_hadr_fabric_application_types|VIEW
+sys|dm_hadr_fabric_applications|VIEW
+sys|dm_hadr_fabric_cluster_health_states|VIEW
+sys|dm_hadr_fabric_config_parameters|VIEW
+sys|dm_hadr_fabric_continuous_copy_status|VIEW
+sys|dm_hadr_fabric_deployed_application_health_states|VIEW
+sys|dm_hadr_fabric_deployed_applications|VIEW
+sys|dm_hadr_fabric_deployed_code_packages|VIEW
+sys|dm_hadr_fabric_deployed_replicas|VIEW
+sys|dm_hadr_fabric_deployed_service_package_health_states|VIEW
+sys|dm_hadr_fabric_deployed_service_packages|VIEW
+sys|dm_hadr_fabric_deployed_service_types|VIEW
+sys|dm_hadr_fabric_in_progress_work_items|VIEW
+sys|dm_hadr_fabric_node_health_states|VIEW
+sys|dm_hadr_fabric_nodes|VIEW
+sys|dm_hadr_fabric_partition_health_states|VIEW
+sys|dm_hadr_fabric_partition_states|VIEW
+sys|dm_hadr_fabric_partitions|VIEW
+sys|dm_hadr_fabric_replica_health_states|VIEW
+sys|dm_hadr_fabric_replica_states|VIEW
+sys|dm_hadr_fabric_replicas|VIEW
+sys|dm_hadr_fabric_service_health_states|VIEW
+sys|dm_hadr_fabric_service_types|VIEW
+sys|dm_hadr_fabric_services|VIEW
+sys|dm_hadr_instance_node_map|VIEW
+sys|dm_hadr_internal_availability_groups|VIEW
+sys|dm_hadr_internal_availability_replicas|VIEW
+sys|dm_hadr_name_id_map|VIEW
+sys|dm_hadr_physical_seeding_stats|VIEW
+sys|sp_multidb_milink|EXTENDED_STORED_PROCEDURE
+===== Map every group_id seen in dm_hadr_database_replica_states to known catalogs =====
+db_name|group_id|replica_id|is_local|ag_name_in_sys_availability_groups|is_distributed|replica_in_sys_availability_replicas|ars_role|ars_connected
+-------|--------|----------|--------|----------------------------------|--------------|------------------------------------|--------|-------------
+LabDB01|5B42CA6F-7A10-4241-A089-CBFC37796002|3F92D338-90DB-4D0B-9B0C-22774B5FD286|1|NULL|NULL|NULL|PRIMARY|CONNECTED
+LabDB02|B9125A08-D630-4003-82D3-97F7CCEECF28|3E4AF8C1-6336-4518-8ECB-89AD05C56AAA|1|NULL|NULL|NULL|PRIMARY|CONNECTED
+LabDB03|A0C0A291-1241-4D29-B973-B73767B1DC82|8FA86B45-676A-4685-8C05-0305E573A88E|1|NULL|NULL|NULL|PRIMARY|CONNECTED
+master|DDD46394-9FB7-448C-B799-F52DFAEBAA68|A1E09EFA-EB8E-45B9-9FA6-E8D6C6FDBB35|1|NULL|NULL|NULL|NULL|NULL
+model|421A6435-3E1D-4D1B-AE58-C405F2521093|6F98B684-2175-40B1-B22D-BF2C2CE12FFC|1|sqlmi-milink-multidb-lab_AG|0|F36649C6C926|PRIMARY|CONNECTED
+msdb|0543A615-0AD0-4B15-A78E-8EE060BCB115|16DAB0DE-6AB5-4730-A095-6FE0945DE691|1|NULL|NULL|NULL|NULL|NULL
+===== Customer test query: one link row per database? =====
+db_name|group_id|synchronization_state_desc|synchronization_health_desc
+-------|--------|--------------------------|---------------------------
+master|DDD46394-9FB7-448C-B799-F52DFAEBAA68|SYNCHRONIZED|HEALTHY
+msdb|0543A615-0AD0-4B15-A78E-8EE060BCB115|SYNCHRONIZED|HEALTHY
+LabDB02|B9125A08-D630-4003-82D3-97F7CCEECF28|SYNCHRONIZED|HEALTHY
+LabDB03|A0C0A291-1241-4D29-B973-B73767B1DC82|SYNCHRONIZED|HEALTHY
+LabDB01|5B42CA6F-7A10-4241-A089-CBFC37796002|SYNCHRONIZED|HEALTHY
+===== Doc query (failover-how-to, LSN on SQL Server): join drs.group_id = ag.group_id WHERE is_distributed = 1 =====
+Replication group|Database name|database_id|group_id|replica_id|synchronization_state_desc|end_of_log_lsn|last_hardened_lsn
+-----------------|-------------|-----------|--------|----------|--------------------------|--------------|-----------------
+===== Doc query (failover-how-to, replication lag) =====
+Link name|Link role|Link connected state|Link sync health|Link replication latency (seconds)
+---------|---------|--------------------|----------------|----------------------------------
+===== sp_milink_check (CU28) =====
+err|msg
+---|---
+2812|Could not find stored procedure 'sys.sp_milink_check'.

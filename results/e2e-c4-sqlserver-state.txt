@@ -1,0 +1,31 @@
+captured_at
+-----------
+2026-12-23 02:28:08.2591263
+name|replica_server_name|endpoint_url|role_desc|connected_state_desc|synchronization_health_desc|last_connect_error_number|last_connect_error_description|last_connect_error_timestamp
+----|-------------------|------------|---------|--------------------|---------------------------|-------------------------|------------------------------|----------------------------
+ctl-e2e-dag|LAB-SQL-AG2|TCP://10.60.1.10:5022|PRIMARY|CONNECTED|HEALTHY|NULL|NULL|NULL
+ctl-e2e-dag|sqlmi-milink-multidb-lab_AG|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[managed_model]|SECONDARY|CONNECTED|HEALTHY|NULL|NULL|NULL
+connect_time|client_net_address|local_net_address|local_tcp_port
+------------|------------------|-----------------|--------------
+2026-12-23 02:27:06.637|10.60.0.13|10.60.1.10|5022
+LogDate|Text
+-------|----
+2026-12-23 02:27:23.480|Always On Availability Groups connection with secondary database established for primary database 'LabDB04' on the availability replica '1DA3E9C0-775D-86DF-E344-488FE343622B' with Replica ID: {38f7e8db-5334-3649-3e74-3dfda5c8637c}. This is an informational
+2026-12-23 02:27:23.480|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [89651512-5EBE-BC51-0517-B82CFD065A4B]->[38F7E8DB-5334-3649-3E74-3DFDA5C8637C], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:23.440|Always On Availability Groups connection with secondary database established for primary database 'LabDB04' on the availability replica '1DA3E9C0-775D-86DF-E344-488FE343622B' with Replica ID: {38f7e8db-5334-3649-3e74-3dfda5c8637c}. This is an informational
+2026-12-23 02:27:22.250|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [89651512-5EBE-BC51-0517-B82CFD065A4B]->[38F7E8DB-5334-3649-3E74-3DFDA5C8637C], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:22.240|Always On Availability Groups connection with secondary database established for primary database 'LabDB04' on the availability replica '1DA3E9C0-775D-86DF-E344-488FE343622B' with Replica ID: {38f7e8db-5334-3649-3e74-3dfda5c8637c}. This is an informational
+2026-12-23 02:27:21.670|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [89651512-5EBE-BC51-0517-B82CFD065A4B]->[38F7E8DB-5334-3649-3E74-3DFDA5C8637C], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:21.100|Database backed up. Database: LabDB04, creation date(time): 2026/12/23(02:12:35), pages dumped: 522, first LSN: 39:448:1, last LSN: 39:552:1, number of dump devices: 1, device information: (FILE=1, TYPE=VIRTUAL_DEVICE: {'{A139F64E-A65A-4DDE-8C16-2EB5FC18DF
+2026-12-23 02:27:20.990|Processed 7 pages for database 'LabDB04', file 'LabDB04_log' on file 1.
+2026-12-23 02:27:20.990|Processed 400 pages for database 'LabDB04', file 'LabDB04' on file 1.
+2026-12-23 02:27:19.900|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [89651512-5EBE-BC51-0517-B82CFD065A4B]->[38F7E8DB-5334-3649-3E74-3DFDA5C8637C], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:19.900|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [89651512-5EBE-BC51-0517-B82CFD065A4B]->[38F7E8DB-5334-3649-3E74-3DFDA5C8637C], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:19.900|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [89651512-5EBE-BC51-0517-B82CFD065A4B]->[38F7E8DB-5334-3649-3E74-3DFDA5C8637C], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:19.900|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [89651512-5EBE-BC51-0517-B82CFD065A4B]->[38F7E8DB-5334-3649-3E74-3DFDA5C8637C], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:19.880|A connection for availability group '78C7D805-3A8C-652A-DBA4-97C28A0326C0' from availability replica 'LAB-SQL-AG2' with id  [89651512-5EBE-BC51-0517-B82CFD065A4B] to '1DA3E9C0-775D-86DF-E344-488FE343622B' with id [38F7E8DB-5334-3649-3E74-3DFDA5C8637C] has 
+2026-12-23 02:27:19.750|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [89651512-5EBE-BC51-0517-B82CFD065A4B]->[38F7E8DB-5334-3649-3E74-3DFDA5C8637C], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:06.990|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [6A60B5C6-79F2-F82D-C95F-DC695A2685BA]->[FA669FC1-A181-C900-AB6A-C346327F57D1], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:27:06.880|A connection for availability group 'ctl-e2e-dag' from availability replica 'LAB-SQL-AG2' with id  [6A60B5C6-79F2-F82D-C95F-DC695A2685BA] to 'sqlmi-milink-multidb-lab_AG' with id [FA669FC1-A181-C900-AB6A-C346327F57D1] has been successfully established.  Th
+2026-12-23 02:27:06.770|Always On: DebugTraceVarArgs AR '[HADR] [Primary] operation on replicas [6A60B5C6-79F2-F82D-C95F-DC695A2685BA]->[FA669FC1-A181-C900-AB6A-C346327F57D1], database [LabDB04], remote endpoint [tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:50
+2026-12-23 02:26:07.400|The state of the local availability replica in availability group 'LAB-SQL-AG2' has changed from 'PRIMARY_NORMAL' to 'GLOBAL_PRIMARY'.  The state changed because the local availability group is joining a distributed availability group as primary role.  For

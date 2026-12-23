@@ -1,0 +1,24 @@
+Changed database context to 'master'.
+name|type_desc|state_desc|role_desc|connection_auth_desc|is_encryption_enabled|encryption_algorithm_desc
+----|---------|----------|---------|--------------------|---------------------|-------------------------
+database_mirroring_endpoint|DATABASE_MIRRORING|STARTED|ALL|CERTIFICATE|1|AES
+Processed 504 pages for database 'LabDB01', file 'LabDB01' on file 1.
+Processed 2 pages for database 'LabDB01', file 'LabDB01_log' on file 1.
+BACKUP DATABASE successfully processed 506 pages in 0.155 seconds (25.478 MB/sec).
+Processed 440 pages for database 'LabDB02', file 'LabDB02' on file 1.
+Processed 2 pages for database 'LabDB02', file 'LabDB02_log' on file 1.
+BACKUP DATABASE successfully processed 442 pages in 0.137 seconds (25.176 MB/sec).
+Processed 440 pages for database 'LabDB03', file 'LabDB03' on file 1.
+Processed 2 pages for database 'LabDB03', file 'LabDB03_log' on file 1.
+BACKUP DATABASE successfully processed 442 pages in 0.152 seconds (22.692 MB/sec).
+name|recovery_model_desc|state_desc
+----|-------------------|----------
+LabDB01|FULL|ONLINE
+LabDB02|FULL|ONLINE
+LabDB03|FULL|ONLINE
+multidb_milink_enabled
+----------------------
+1
+name|group_id|is_distributed|cluster_type_desc
+----|--------|--------------|-----------------
+LAB-SQL-AG|4C93D6C5-0101-A24E-EFAA-D9C17EDDEE13|0|none

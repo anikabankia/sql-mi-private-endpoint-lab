@@ -1,0 +1,6 @@
+Changed database context to 'master'.
+name|group_id|is_distributed|replica_server_name|endpoint_url
+----|--------|--------------|-------------------|------------
+LAB-SQL-AG|4C93D6C5-0101-A24E-EFAA-D9C17EDDEE13|0|vm-sql2022-lab|TCP://10.60.1.10:5022
+lab-sql-ag-dag|0145A333-1730-41EA-F969-C85FAC219D31|1|LAB-SQL-AG|TCP://10.60.1.10:5022
+lab-sql-ag-dag|0145A333-1730-41EA-F969-C85FAC219D31|1|sqlmi-milink-multidb-lab_AG|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[managed_model]

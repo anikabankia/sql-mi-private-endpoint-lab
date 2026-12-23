@@ -1,0 +1,18 @@
+link_name|db_name|is_local|is_primary_replica|internal_group_is_distributed|synchronization_state_desc|synchronization_health_desc|last_hardened_lsn|last_hardened_time|secondary_lag_seconds|connected_state_desc|role_desc
+---------|-------|--------|------------------|-----------------------------|--------------------------|---------------------------|-----------------|------------------|---------------------|--------------------|---------
+lab-sql-ag-dag|LabDB01|0|0|1|SYNCHRONIZED|HEALTHY|39000000186400001|2026-12-08 23:18:49.500|0|CONNECTED|SECONDARY
+lab-sql-ag-dag|LabDB02|0|0|1|SYNCHRONIZED|HEALTHY|39000000162400001|2026-12-08 23:18:49.560|0|CONNECTED|SECONDARY
+lab-sql-ag-dag|LabDB03|0|0|1|SYNCHRONIZED|HEALTHY|39000000162400001|2026-12-08 23:18:49.613|0|CONNECTED|SECONDARY
+== DAG-level replica health ==
+name|replica_server_name|availability_mode_desc|role_desc|connected_state_desc|synchronization_health_desc
+----|-------------------|----------------------|---------|--------------------|---------------------------
+lab-sql-ag-dag|LAB-SQL-AG|SYNCHRONOUS_COMMIT|PRIMARY|CONNECTED|HEALTHY
+lab-sql-ag-dag|sqlmi-milink-multidb-lab_AG|SYNCHRONOUS_COMMIT|SECONDARY|CONNECTED|HEALTHY
+== DAG and per-db group state ==
+group_id|name|src|primary_replica|synchronization_health_desc
+--------|----|---|---------------|---------------------------
+4C93D6C5-0101-A24E-EFAA-D9C17EDDEE13|LAB-SQL-AG|catalog|vm-sql2022-lab|HEALTHY
+0145A333-1730-41EA-F969-C85FAC219D31|lab-sql-ag-dag|catalog|LAB-SQL-AG|HEALTHY
+B1DE55BE-A115-E1A7-C05B-E4776F2354EE|6473228C-61AE-3C62-3692-A8F31619335D|internal|LAB-SQL-AG|HEALTHY
+E0B49B98-4DA2-AD4F-2069-C9A56B126D66|828E1766-98A6-57FB-3BDE-8D0952F100A2|internal|LAB-SQL-AG|HEALTHY
+533C1D3B-BB24-2871-73E3-5749BCDA7C7E|825A97C2-0AB8-A0B8-D6EF-5F2D022A4495|internal|LAB-SQL-AG|HEALTHY

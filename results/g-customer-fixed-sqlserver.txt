@@ -1,0 +1,8 @@
+DAGName|DBName|LocalReplica|LocalRole|RemoteReplica|RemoteConnectionState|RemoteSyncHealth|DBLagSeconds
+-------|------|------------|---------|-------------|---------------------|----------------|------------
+lab-sql-ag-dag|LabDB01|LAB-SQL-AG|PRIMARY|sqlmi-milink-multidb-lab_AG|CONNECTED|HEALTHY|0
+lab-sql-ag-dag|LabDB02|LAB-SQL-AG|PRIMARY|sqlmi-milink-multidb-lab_AG|CONNECTED|HEALTHY|0
+lab-sql-ag-dag|LabDB03|LAB-SQL-AG|PRIMARY|sqlmi-milink-multidb-lab_AG|CONNECTED|HEALTHY|0
+rows_returned
+-------------
+3

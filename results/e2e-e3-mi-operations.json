@@ -1,0 +1,46 @@
+{
+  "value": [
+    {
+      "id": "/subscriptions/<subscription-id>/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/operations/9d0160e4-3765-4c51-89d2-85261ab01c49",
+      "name": "9d0160e4-3765-4c51-89d2-85261ab01c49",
+      "properties": {
+        "isCancellable": false,
+        "managedInstanceName": "sqlmi-milink-multidb-lab",
+        "operation": "UpsertManagedServer",
+        "operationFriendlyName": "UPDATE MANAGED SERVER",
+        "percentComplete": 100,
+        "startTime": "2026-12-08T22:26:21.393Z",
+        "state": "Succeeded"
+      },
+      "type": "Microsoft.Sql/managedInstances/operations"
+    },
+    {
+      "id": "/subscriptions/<subscription-id>/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/operations/42e3f041-a0d0-4d85-8252-e75b12b4b4d3",
+      "name": "42e3f041-a0d0-4d85-8252-e75b12b4b4d3",
+      "properties": {
+        "isCancellable": false,
+        "managedInstanceName": "sqlmi-milink-multidb-lab",
+        "operation": "UpsertManagedServer",
+        "operationFriendlyName": "UPDATE MANAGED SERVER",
+        "percentComplete": 100,
+        "startTime": "2026-12-08T23:04:55.073Z",
+        "state": "Succeeded"
+      },
+      "type": "Microsoft.Sql/managedInstances/operations"
+    },
+    {
+      "id": "/subscriptions/<subscription-id>/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/operations/89faaa33-7f0c-4d6e-99b3-0ca4f4d73888",
+      "name": "89faaa33-7f0c-4d6e-99b3-0ca4f4d73888",
+      "properties": {
+        "isCancellable": false,
+        "managedInstanceName": "sqlmi-milink-multidb-lab",
+        "operation": "UpsertManagedServer",
+        "operationFriendlyName": "UPDATE MANAGED SERVER",
+        "percentComplete": 100,
+        "startTime": "2026-12-09T16:40:45.92Z",
+        "state": "Succeeded"
+      },
+      "type": "Microsoft.Sql/managedInstances/operations"
+    }
+  ]
+}

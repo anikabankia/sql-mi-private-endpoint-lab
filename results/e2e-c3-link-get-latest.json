@@ -1,0 +1,35 @@
+{
+  "id": "/subscriptions/<subscription-id>/resourceGroups/rg-milink-multidb-lab/providers/Microsoft.Sql/managedInstances/sqlmi-milink-multidb-lab/distributedAvailabilityGroups/ctl-e2e-dag",
+  "name": "ctl-e2e-dag",
+  "properties": {
+    "databases": [
+      {
+        "connectedState": "CONNECTED",
+        "databaseName": "LabDB04",
+        "instanceRedoReplicationLagSeconds": 0,
+        "instanceReplicaId": "38f7e8db-5334-3649-3e74-3dfda5c8637c",
+        "instanceSendReplicationLagSeconds": 0,
+        "lastCommitLsn": "0",
+        "lastHardenedLsn": "39000000056000001",
+        "lastHardenedTime": "2026-12-23T02:27:39.197Z",
+        "lastReceivedLsn": "39000000055200001",
+        "lastReceivedTime": "2026-12-23T02:27:39.193Z",
+        "partnerAuthCertValidity": {},
+        "partnerReplicaId": "89651512-5ebe-bc51-0517-b82cfd065a4b",
+        "replicaState": "LinkSynchronizing",
+        "synchronizationHealth": "HEALTHY"
+      }
+    ],
+    "distributedAvailabilityGroupId": "6bf0c471-2e38-4024-bf45-b16047cc3c8f",
+    "distributedAvailabilityGroupName": "ctl-e2e-dag",
+    "instanceAvailabilityGroupName": "sqlmi-milink-multidb-lab_AG",
+    "instanceLinkRole": "Secondary",
+    "linkMode": "MultiDatabase",
+    "partnerAvailabilityGroupName": "LAB-SQL-AG2",
+    "partnerEndpoint": "TCP://10.60.1.10:5022",
+    "partnerLinkRole": "Primary",
+    "replicationMode": "Async",
+    "seedingMode": "Automatic"
+  },
+  "type": "Microsoft.Sql/managedInstances/distributedAvailabilityGroups"
+}

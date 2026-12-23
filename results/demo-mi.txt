@@ -1,0 +1,4 @@
+Changed database context to 'master'.
+== Corrected: last hardened LSN (multi-database mode) ==
+lab-sql-ag-dag|LabDB01|5|1|5B42CA6F-7A10-4241-A089-CBFC37796002|3F92D338-90DB-4D0B-9B0C-22774B5FD286|SYNCHRONIZED|39000000200800001|39000000201600001
+== Corrected: link health and latency, per database (run on the primary) ==

@@ -1,0 +1,6 @@
+name|is_distributed
+----|--------------
+LAB-SQL-AG|0
+LAB-SQL-AG2|0
+
+(2 rows affected)

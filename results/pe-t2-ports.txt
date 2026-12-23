@@ -1,0 +1,12 @@
+== VNet-local endpoint sqlmi-milink-multidb-lab.bc3880553191.database.windows.net ==
+
+Name                                                  IPAddress
+----                                                  ---------
+tr46429.centralus1-a.worker.vnet.database.windows.net 10.60.0.9
+
+
+private endpoint  10.60.2.4 (10.60.2.4)                                        port 1433: TcpTestSucceeded=True
+private endpoint  10.60.2.4 (10.60.2.4)                                        port 5022: TcpTestSucceeded=False
+VNet-local        sqlmi-milink-multidb-lab.bc3880553191.database.windows.net (10.60.0.9) port 1433: TcpTestSucceeded=True
+VNet-local        sqlmi-milink-multidb-lab.bc3880553191.database.windows.net (10.60.0.9) port 5022: TcpTestSucceeded=True
+

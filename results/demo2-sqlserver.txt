@@ -1,0 +1,30 @@
+===== 1. ARTICLE: last hardened LSN (expect 0 rows) =====
+Replication group|Database name|Sync state|Last hardened LSN
+-----------------|-------------|----------|-----------------
+article_lsn_rows
+----------------
+0
+===== 1. CORRECTED: last hardened LSN =====
+Replication group|Database name|Sync state|Last hardened LSN
+-----------------|-------------|----------|-----------------
+lab-sql-ag-dag|LabDB01|SYNCHRONIZED|39000000201600001
+lab-sql-ag-dag|LabDB02|SYNCHRONIZED|39000000178400001
+lab-sql-ag-dag|LabDB03|SYNCHRONIZED|39000000197600001
+corrected_lsn_rows
+------------------
+3
+===== 2. ARTICLE: link health and latency (expect 0 rows) =====
+Link name|Link role|Link connected state|Link sync health|Latency (s)
+---------|---------|--------------------|----------------|-----------
+article_health_rows
+-------------------
+0
+===== 2. CORRECTED: link health and latency (rows on the primary) =====
+Link name|Database name|Link role|Link connected state|Link sync health|Latency (s)
+---------|-------------|---------|--------------------|----------------|-----------
+lab-sql-ag-dag|LabDB01|PRIMARY|CONNECTED|HEALTHY|0
+lab-sql-ag-dag|LabDB02|PRIMARY|CONNECTED|HEALTHY|0
+lab-sql-ag-dag|LabDB03|PRIMARY|CONNECTED|HEALTHY|0
+corrected_health_rows
+---------------------
+3

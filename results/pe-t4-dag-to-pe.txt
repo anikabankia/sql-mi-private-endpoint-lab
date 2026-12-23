@@ -1,0 +1,8 @@
+Msg 47523, Level 16, State 1, Server vm-sql2022-lab, Line 4
+'ALTER AVAILABILITY GROUP MODIFY AVAILABILITY GROUP' command failed. Specified option is not supported for altering distributed availability group in which secondary participant is Azure SQL Managed Instance.
+replica_server_name|endpoint_url
+-------------------|------------
+LAB-SQL-AG|TCP://10.60.1.10:5022
+sqlmi-milink-multidb-lab_AG|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[managed_model]
+
+(2 rows affected)

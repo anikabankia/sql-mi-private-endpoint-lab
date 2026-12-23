@@ -1,0 +1,2 @@
+sqlmi-milink-multidb-lab.bc3880553191.database.windows.net|lab-sql-ag-dag|sqlmi-milink-multidb-lab_AG|SECONDARY|1|ASYNCHRONOUS_COMMIT
+sqlmi-milink-multidb-lab.bc3880553191.database.windows.net|lab-sql-ag-dag|LAB-SQL-AG|NULL|NULL|ASYNCHRONOUS_COMMIT

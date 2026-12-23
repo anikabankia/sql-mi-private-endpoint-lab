@@ -1,0 +1,10 @@
+Changed database context to 'master'.
+Processed 416 pages for database 'LabDB04', file 'LabDB04' on file 1.
+Processed 2 pages for database 'LabDB04', file 'LabDB04_log' on file 1.
+BACKUP DATABASE successfully processed 418 pages in 0.121 seconds (26.956 MB/sec).
+name|is_distributed|replica_server_name|endpoint_url
+----|--------------|-------------------|------------
+LAB-SQL-AG|0|vm-sql2022-lab|TCP://10.60.1.10:5022
+LAB-SQL-AG2|0|vm-sql2022-lab|TCP://10.60.1.10:5022
+pe-e2e-dag|1|LAB-SQL-AG2|TCP://10.60.1.10:5022
+pe-e2e-dag|1|sqlmi-milink-multidb-lab_AG|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[managed_model]

@@ -1,0 +1,36 @@
+captured_at
+-----------
+2026-12-23 02:19:50.8854921
+name|replica_server_name|endpoint_url|role_desc|connected_state_desc|synchronization_health_desc|last_connect_error_number|last_connect_error_description|last_connect_error_timestamp
+----|-------------------|------------|---------|--------------------|---------------------------|-------------------------|------------------------------|----------------------------
+pe-e2e-dag|LAB-SQL-AG2|TCP://10.60.1.10:5022|PRIMARY|CONNECTED|HEALTHY|NULL|NULL|NULL
+pe-e2e-dag|sqlmi-milink-multidb-lab_AG|tcp://sqlmi-milink-multidb-lab.bc3880553191.database.windows.net:5022;Server=[sqlmi-milink-multidb-lab];Database=[managed_model]|SECONDARY|DISCONNECTED|NOT_HEALTHY|NULL|NULL|NULL
+connect_time|client_net_address|local_net_address|local_tcp_port
+------------|------------------|-----------------|--------------
+LogDate|Text
+-------|----
+2026-12-23 02:12:36.180|The state of the local availability replica in availability group 'LAB-SQL-AG2' has changed from 'PRIMARY_NORMAL' to 'GLOBAL_PRIMARY'.  The state changed because the local availability group is joining a distributed availability group as primary role.  For
+2026-12-23 02:12:36.170|The state of the local availability replica in availability group 'LAB-SQL-AG2' has changed from 'PRIMARY_PENDING' to 'PRIMARY_NORMAL'.  The state changed because the local replica has completed processing Online command from Windows Server Failover Cluste
+2026-12-23 02:12:36.160|The state of the local availability replica in availability group 'LAB-SQL-AG2' has changed from 'NOT_AVAILABLE' to 'RESOLVING_NORMAL'.  The state changed because the local availability replica is joining the availability group.  For more information, see 
+2026-12-23 02:12:36.160|Always On: The local replica of availability group 'LAB-SQL-AG2' is preparing to transition to the primary role. This is an informational message only. No user action is required.
+2026-12-23 02:12:36.160|The state of the local availability replica in availability group 'LAB-SQL-AG2' has changed from 'RESOLVING_NORMAL' to 'PRIMARY_PENDING'.  The state changed because the availability group is coming online.  For more information, see the SQL Server error lo
+2026-12-23 02:12:36.120|Database backed up. Database: LabDB04, creation date(time): 2026/12/23(02:12:35), pages dumped: 427, first LSN: 39:448:1, last LSN: 39:472:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'C:\lab\LabDB04.bak'}). This is an information
+2026-12-23 02:12:35.940|Setting database option RECOVERY to FULL for database 'LabDB04'.
+2026-12-23 02:12:35.900|Parallel redo is shutdown for database 'LabDB04' with worker pool size [2].
+2026-12-23 02:12:35.880|Parallel redo is started for database 'LabDB04' with worker pool size [2].
+2026-12-23 02:12:35.870|Starting up database 'LabDB04'.
+2026-12-23 02:06:36.250|Always On Availability Groups connection with secondary database terminated for primary database 'LabDB01' on the availability replica '145F560E-C991-8A3A-14D9-AB0D20AE61AD' with Replica ID: {554934b2-1d2e-87e4-b98f-cccf31d5aae3}. This is an informational 
+2026-12-23 02:06:36.250|Always On Availability Groups connection with secondary database terminated for primary database 'LabDB03' on the availability replica 'B9780E00-604F-4CC5-3623-DD01ADBADB36' with Replica ID: {f79fcbd3-31e1-4ffe-ecc7-fa7d6e7d1d09}. This is an informational 
+2026-12-23 02:06:36.250|Always On Availability Groups connection with secondary database terminated for primary database 'LabDB02' on the availability replica '0F27CD2B-C368-1B4F-86F3-241398F3B005' with Replica ID: {0c8a855e-cdda-0dca-30cb-93a501bf1009}. This is an informational 
+2026-12-23 02:06:36.250|The state of the local availability replica in availability group 'LAB-SQL-AG' has changed from 'GLOBAL_PRIMARY' to 'PRIMARY_NORMAL'.  The state changed because a distributed availability group is being dropped.  For more information, see the SQL Server er
+2026-12-23 02:06:26.540|A connection timeout has occurred on a previously established connection to availability replica 'sqlmi-milink-multidb-lab_AG' with id [045F8CF2-AC15-0CD6-74B3-B12DA090496E].  Either a networking or a firewall issue exists or the availability replica has t
+2026-12-23 02:06:16.240|Always On Availability Groups connection with secondary database terminated for primary database 'LabDB01' on the availability replica '145F560E-C991-8A3A-14D9-AB0D20AE61AD' with Replica ID: {554934b2-1d2e-87e4-b98f-cccf31d5aae3}. This is an informational 
+2026-12-23 02:06:16.240|A connection timeout has occurred on a previously established connection to availability replica '145F560E-C991-8A3A-14D9-AB0D20AE61AD' with id [554934B2-1D2E-87E4-B98F-CCCF31D5AAE3].  Either a networking or a firewall issue exists or the availability repl
+2026-12-23 02:06:16.150|Always On Availability Groups connection with secondary database terminated for primary database 'LabDB03' on the availability replica 'B9780E00-604F-4CC5-3623-DD01ADBADB36' with Replica ID: {f79fcbd3-31e1-4ffe-ecc7-fa7d6e7d1d09}. This is an informational 
+2026-12-23 02:06:16.150|A connection timeout has occurred on a previously established connection to availability replica 'B9780E00-604F-4CC5-3623-DD01ADBADB36' with id [F79FCBD3-31E1-4FFE-ECC7-FA7D6E7D1D09].  Either a networking or a firewall issue exists or the availability repl
+2026-12-23 02:06:16.090|Always On Availability Groups connection with secondary database terminated for primary database 'LabDB02' on the availability replica '0F27CD2B-C368-1B4F-86F3-241398F3B005' with Replica ID: {0c8a855e-cdda-0dca-30cb-93a501bf1009}. This is an informational 
+2026-12-23 02:06:16.090|A connection timeout has occurred on a previously established connection to availability replica '0F27CD2B-C368-1B4F-86F3-241398F3B005' with id [0C8A855E-CDDA-0DCA-30CB-93A501BF1009].  Either a networking or a firewall issue exists or the availability repl
+2026-12-23 02:04:51.400|Always On Availability Groups connection with secondary database established for primary database 'LabDB01' on the availability replica '145F560E-C991-8A3A-14D9-AB0D20AE61AD' with Replica ID: {554934b2-1d2e-87e4-b98f-cccf31d5aae3}. This is an informational
+2026-12-23 02:04:51.350|Always On Availability Groups connection with secondary database established for primary database 'LabDB01' on the availability replica '145F560E-C991-8A3A-14D9-AB0D20AE61AD' with Replica ID: {554934b2-1d2e-87e4-b98f-cccf31d5aae3}. This is an informational
+2026-12-23 02:04:51.340|Always On Availability Groups connection with secondary database established for primary database 'LabDB03' on the availability replica 'B9780E00-604F-4CC5-3623-DD01ADBADB36' with Replica ID: {f79fcbd3-31e1-4ffe-ecc7-fa7d6e7d1d09}. This is an informational
+2026-12-23 02:04:51.280|Always On Availability Groups connection with secondary database established for primary database 'LabDB03' on the availability replica 'B9780E00-604F-4CC5-3623-DD01ADBADB36' with Replica ID: {f79fcbd3-31e1-4ffe-ecc7-fa7d6e7d1d09}. This is an informational

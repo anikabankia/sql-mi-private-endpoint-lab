@@ -1,0 +1,17 @@
+[
+  {
+    "msg": "{\"status\":\"Failed\",\"error\":{\"code\":\"ResourceOperationFailure\",\"message\":\"The resource operation completed with terminal provisioning state 'Failed'.\",\"details\":[{\"code\":\"CloudLifterChimeraUcsConnectionNoResponse\",\"message\":\"Azure SQL Managed Instance link creation failed because either connection to SQL Server failed or SQL Server did not respond. Please verify the network connectivity and firewall rules are configured according to the guidelines described at https://aka.ms/mi-link-troubleshooting, and retry the operation.\"}]}}",
+    "st": "Failed",
+    "t": "2026-12-23T02:20:09.269916Z"
+  },
+  {
+    "msg": null,
+    "st": "Accepted",
+    "t": "2026-12-23T02:13:41.351459Z"
+  },
+  {
+    "msg": null,
+    "st": "Started",
+    "t": "2026-12-23T02:13:40.0389183Z"
+  }
+]

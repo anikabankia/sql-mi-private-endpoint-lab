@@ -1,0 +1,21 @@
+link_name|db_name|is_local|is_primary_replica|internal_group_is_distributed|synchronization_state_desc|synchronization_health_desc|last_hardened_lsn|last_hardened_time|secondary_lag_seconds|connected_state_desc|role_desc
+---------|-------|--------|------------------|-----------------------------|--------------------------|---------------------------|-----------------|------------------|---------------------|--------------------|---------
+lab-sql-ag-dag|LabDB01|1|1|0|SYNCHRONIZED|HEALTHY|39000000184000001|2026-12-08 23:07:22.223|NULL|CONNECTED|PRIMARY
+lab-sql-ag-dag|LabDB02|1|1|0|SYNCHRONIZED|HEALTHY|39000000160000001|2026-12-08 23:07:20.347|NULL|CONNECTED|PRIMARY
+lab-sql-ag-dag|LabDB03|1|1|0|SYNCHRONIZED|HEALTHY|39000000160000001|2026-12-08 23:07:17.367|NULL|CONNECTED|PRIMARY
+== DAG-level replica health ==
+name|replica_server_name|availability_mode_desc|role_desc|connected_state_desc|synchronization_health_desc
+----|-------------------|----------------------|---------|--------------------|---------------------------
+lab-sql-ag-dag|sqlmi-milink-multidb-lab_AG|ASYNCHRONOUS_COMMIT|SECONDARY|CONNECTED|HEALTHY
+lab-sql-ag-dag|LAB-SQL-AG|ASYNCHRONOUS_COMMIT|NULL|NULL|NULL
+== DAG and per-db group state ==
+group_id|name|src|primary_replica|synchronization_health_desc
+--------|----|---|---------------|---------------------------
+421A6435-3E1D-4D1B-AE58-C405F2521093|sqlmi-milink-multidb-lab_AG|catalog|F36649C6C926|HEALTHY
+0145A333-1730-41EA-F969-C85FAC219D31|lab-sql-ag-dag|catalog|sqlmi-milink-multidb-lab_AG|NOT_HEALTHY
+B9125A08-D630-4003-82D3-97F7CCEECF28|0F27CD2B-C368-1B4F-86F3-241398F3B005|internal|F36649C6C926|HEALTHY
+533C1D3B-BB24-2871-73E3-5749BCDA7C7E|825A97C2-0AB8-A0B8-D6EF-5F2D022A4495|internal|LAB-SQL-AG|HEALTHY
+A0C0A291-1241-4D29-B973-B73767B1DC82|B9780E00-604F-4CC5-3623-DD01ADBADB36|internal|F36649C6C926|HEALTHY
+B1DE55BE-A115-E1A7-C05B-E4776F2354EE|6473228C-61AE-3C62-3692-A8F31619335D|internal|LAB-SQL-AG|HEALTHY
+5B42CA6F-7A10-4241-A089-CBFC37796002|145F560E-C991-8A3A-14D9-AB0D20AE61AD|internal|F36649C6C926|HEALTHY
+E0B49B98-4DA2-AD4F-2069-C9A56B126D66|828E1766-98A6-57FB-3BDE-8D0952F100A2|internal|LAB-SQL-AG|HEALTHY

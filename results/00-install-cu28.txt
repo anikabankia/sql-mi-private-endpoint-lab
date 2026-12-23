@@ -1,0 +1,33 @@
+SHA256=0C0FDE7858B349B476D2B667F399E707A67235F1C4AEDFD68564C3534192F686
+ExitCode=3010
+Overall summary:
+  Final result:                  Passed but reboot required, see logs for details
+  Exit code (Decimal):           3010
+  Start time:                    2026-12-08 22:32:50
+  End time:                      2026-12-08 22:38:43
+  Requested action:              Patch
+
+Instance MSSQLSERVER overall summary:
+  Final result:                  Passed but reboot required, see logs for details
+  Exit code (Decimal):           3010
+  Start time:                    2026-12-08 22:33:23
+  End time:                      2026-12-08 22:38:39
+  Requested action:              Patch
+
+Machine Properties:
+  Machine name:                  vm-sql2022-lab
+  Machine processor count:       4
+  OS version:                    Microsoft Windows Server 2022 Datacenter (10.0.20348)
+  OS service pack:               
+  OS region:                     United States
+  OS language:                   English (United States)
+  OS architecture:               x64
+  Process architecture:          64 Bit
+  OS clustered:                  No
+
+Product features discovered:
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+  SQL Server 2022      MSSQLSERVER          MSSQL16.MSSQLSERVER            Database Engine Services                 1033                 Developer Edition    16.0.4255.1     No         Yes       
+  SQL Server 2022      MSSQLSERVER          MSSQL16.MSSQLSERVER            SQL Server Replication                   1033                 Developer Edition    16.0.4255.1     No         Yes       
+  SQL Server 2022      MSSQLSERVER          MSSQL16.MSSQLSERVER            Full-Text and Semantic Extractions for Search 1033                 Developer Edition    16.0.4255.1     No         Yes       
+

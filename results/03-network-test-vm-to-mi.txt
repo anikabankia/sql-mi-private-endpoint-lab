@@ -1,0 +1,25 @@
+Name                                                        Type IPAddress
+----                                                        ---- ---------
+sqlmi-milink-multidb-lab.bc3880553191.database.windows.net CNAME          
+tr46429.centralus1-a.worker.vnet.database.windows.net          A 10.60.0.9
+
+
+
+
+ComputerName     : sqlmi-milink-multidb-lab.bc3880553191.database.windows.net
+RemoteAddress    : 10.60.0.9
+RemotePort       : 1433
+TcpTestSucceeded : True
+
+
+
+
+
+ComputerName     : sqlmi-milink-multidb-lab.bc3880553191.database.windows.net
+RemoteAddress    : 10.60.0.9
+RemotePort       : 5022
+TcpTestSucceeded : True
+
+
+
+

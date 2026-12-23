@@ -1,0 +1,11 @@
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+Processed 59 pages for database 'LabDB01', file 'LabDB01_log' on file 1.
+BACKUP LOG successfully processed 59 pages in 0.033 seconds (13.967 MB/sec).
+Processed 49 pages for database 'LabDB02', file 'LabDB02_log' on file 1.
+BACKUP LOG successfully processed 49 pages in 0.026 seconds (14.723 MB/sec).
+Processed 49 pages for database 'LabDB03', file 'LabDB03_log' on file 1.
+BACKUP LOG successfully processed 49 pages in 0.026 seconds (14.723 MB/sec).
+TraceFlag|Status|Global|Session
+---------|------|------|-------
+1800|1|1|0
+9567|1|1|0

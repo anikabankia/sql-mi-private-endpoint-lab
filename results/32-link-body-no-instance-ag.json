@@ -1,0 +1,21 @@
+{
+ "properties": {
+  "partnerAvailabilityGroupName": "LAB-SQL-AG",
+  "partnerEndpoint": "TCP://10.60.1.10:5022",
+  "instanceLinkRole": "Secondary",
+  "failoverMode": "Manual",
+  "seedingMode": "Automatic",
+  "linkMode": "MultiDatabase",
+  "databases": [
+   {
+    "databaseName": "LabDB01"
+   },
+   {
+    "databaseName": "LabDB02"
+   },
+   {
+    "databaseName": "LabDB03"
+   }
+  ]
+ }
+}

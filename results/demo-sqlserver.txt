@@ -1,0 +1,11 @@
+Changed database context to 'master'.
+== Corrected: last hardened LSN (multi-database mode) ==
+Link name|Database name|Database ID|Is local|group_id|replica_id|Sync state|End of log LSN|Last hardened LSN
+---------|-------------|-----------|--------|--------|----------|----------|--------------|-----------------
+lab-sql-ag-dag|LabDB01|5|0|E0B49B98-4DA2-AD4F-2069-C9A56B126D66|554934B2-1D2E-87E4-B98F-CCCF31D5AAE3|SYNCHRONIZED|39000000200800001|39000000201600001
+== Corrected: link health and latency, per database (run on the primary) ==
+Link name|Database name|Link role|Link connected state|Link sync health|Link replication latency (seconds)
+---------|-------------|---------|--------------------|----------------|----------------------------------
+lab-sql-ag-dag|LabDB01|PRIMARY|CONNECTED|HEALTHY|0
+lab-sql-ag-dag|LabDB02|PRIMARY|CONNECTED|HEALTHY|0
+lab-sql-ag-dag|LabDB03|PRIMARY|CONNECTED|HEALTHY|0

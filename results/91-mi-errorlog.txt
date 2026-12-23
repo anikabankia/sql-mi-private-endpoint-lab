@@ -1,0 +1,70 @@
+v|put|ee
+-|---|--
+Microsoft SQL Azure (RTM) - 12.0.2000.8 
+	Nov  2 2026 03:44:38 
+	Copyright (C) 2022 Microsoft Corporation
+|CU|8
+name|group_id|is_distributed
+----|--------|--------------
+LogDate|ProcessInfo|Text
+-------|-----------|----
+2026-12-08 22:58:04.260|Logon|Error: 18456, Severity: 14, State: 8.
+2026-12-08 22:36:19.660|Backup|Filemark on device 'https://wasdpcus1abakmi49883.blob.core.windows.net/bkpmi-sqlmi-milink-multidb-c83aa622-3ce5-4bdd-9914-bea3c97e58e1/backup/00000000-0000-0000-0000-000000000004/Full/2026-12-08T22-36-18_S2_0.bak' appears not to be aligned. The restore ope
+2026-12-08 22:36:06.580|spid77s|Failed to retrieve Property '[InactiveGeoSecondaryDenyConnections]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.Msdb/msdb]'. Error code:[-2147017783] 
+2026-12-08 22:36:06.520|spid77s|Failed to retrieve Property '[DatabaseInDroppingPhase]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.Msdb/msdb]'. Error code:[-2147017783] 
+2026-12-08 22:36:01.130|spid111s|Phase start: Available.
+2026-12-08 22:36:01.130|spid111s|Phase end: Available.
+2026-12-08 22:36:00.580|spid19s|Skipping the default startup of database 'msdb' because the database belongs to an availability group (Group ID:  65538). The database will be started by the availability group. This is an informational message only. No user action is required.
+2026-12-08 22:36:00.580|spid19s|Skipping the default startup of database 'managed_model' because the database belongs to an availability group (Group ID:  65537). The database will be started by the availability group. This is an informational message only. No user action is required.
+2026-12-08 22:36:00.550|spid76s|Failed to retrieve Property '[InactiveGeoSecondaryDenyConnections]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedModelDb/managed_model]'. Error code:[-2147017783] 
+2026-12-08 22:36:00.540|spid76s|Failed to retrieve Property '[DatabaseInDroppingPhase]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedModelDb/managed_model]'. Error code:[-2147017783] 
+2026-12-08 22:36:00.500|spid79s|Phase start: Available.
+2026-12-08 22:36:00.500|spid79s|Phase end: Available.
+2026-12-08 22:36:00.430|spid111s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F7AA5E-0000000200000000-01DD87647FF71D35]
+2026-12-08 22:36:00.370|spid111s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F7AA5E-0000000200000000-01DD87647FEDAE27]
+2026-12-08 22:35:59.860|spid77s|Failed to retrieve Property '[RestoreConfiguration]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.Msdb/msdb]'. Error code:[-2147017783] 
+2026-12-08 22:35:59.610|spid77s|Phase end: Available.
+2026-12-08 22:35:59.570|spid77s|Phase start: Available.
+2026-12-08 22:35:59.360|spid79s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430FF91DB-0000000200000000-01DD87647F5304AD]
+2026-12-08 22:35:59.330|spid79s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430FF91DB-0000000200000000-01DD87647F4E2FF2]
+2026-12-08 22:35:59.320|spid77s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F7AA5E-0000000200000000-01DD87647F4D9301]
+2026-12-08 22:35:59.310|spid77s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F7AA5E-0000000200000000-01DD87647F4B2902]
+2026-12-08 22:35:59.290|spid76s|Failed to retrieve Property '[RestoreConfiguration]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedModelDb/managed_model]'. Error code:[-2147017783] 
+2026-12-08 22:35:59.230|spid76s|Phase end: Available.
+2026-12-08 22:35:59.220|spid76s|Phase start: Available.
+2026-12-08 22:35:58.750|spid76s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430FF91DB-0000000200000000-01DD87647EF5CBA1]
+2026-12-08 22:35:58.720|spid76s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430FF91DB-0000000200000000-01DD87647EF1467B]
+2026-12-08 22:35:58.630|spid77s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F7AA5E-0000000200000000-01DD87647EE49801]
+2026-12-08 22:35:58.610|spid77s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F7AA5E-0000000200000000-01DD87647EE070BA]
+2026-12-08 22:35:58.300|spid76s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430FF91DB-0000000200000000-01DD87647EB19BED]
+2026-12-08 22:35:58.280|spid76s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430FF91DB-0000000200000000-01DD87647EAEE726]
+2026-12-08 22:35:58.210|spid77s|Failed to retrieve Property '[HddData]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.Msdb/msdb]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.210|spid77s|[ReplicaController] 'HddData' Fabric property is set to [false] for database [msdb] Availability Group [0543A615-0AD0-4B15-A78E-8EE060BCB115] Replica [16DAB0DE-6AB5-4730-A095-6FE0945DE691]
+2026-12-08 22:35:58.210|spid77s|Failed to retrieve Property '[HddData]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.Msdb/msdb]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.210|spid77s|[ReplicaController] 'HddData' Fabric property is set to [false] for database [msdb] Availability Group [0543A615-0AD0-4B15-A78E-8EE060BCB115] Replica [16DAB0DE-6AB5-4730-A095-6FE0945DE691]
+2026-12-08 22:35:58.200|spid77s|Failed to retrieve Property '[RebuildLogOnAttach]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.Msdb/msdb]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.200|spid77s|Failed to retrieve Property '[ResumableExternalBackupRestoreCheckpoint]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.Msdb/msdb]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.190|spid77s|Failed to retrieve Property '[RebuildLogOnAttach]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.Msdb/msdb]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.190|spid77s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F7AA5E-0000000200000000-01DD87647EA1123E]
+2026-12-08 22:35:58.170|spid77s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F7AA5E-0000000200000000-01DD87647E9E6310]
+2026-12-08 22:35:58.110|spid76s|Failed to retrieve Property '[HddData]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedModelDb/managed_model]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.110|spid76s|[ReplicaController] 'HddData' Fabric property is set to [false] for database [managed_model] Availability Group [421A6435-3E1D-4D1B-AE58-C405F2521093] Replica [6F98B684-2175-40B1-B22D-BF2C2CE12FFC]
+2026-12-08 22:35:58.110|spid76s|Failed to retrieve Property '[HddData]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedModelDb/managed_model]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.110|spid76s|[ReplicaController] 'HddData' Fabric property is set to [false] for database [managed_model] Availability Group [421A6435-3E1D-4D1B-AE58-C405F2521093] Replica [6F98B684-2175-40B1-B22D-BF2C2CE12FFC]
+2026-12-08 22:35:58.100|spid76s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430FF91DB-0000000200000000-01DD87647E92AAEE]
+2026-12-08 22:35:58.100|spid76s|Failed to retrieve Property '[RebuildLogOnAttach]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedModelDb/managed_model]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.100|spid76s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430FF91DB-0000000200000000-01DD87647E9347D4]
+2026-12-08 22:35:58.100|spid76s|Failed to retrieve Property '[RebuildLogOnAttach]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedModelDb/managed_model]'. Error code:[-2147017783] 
+2026-12-08 22:35:58.100|spid76s|Failed to retrieve Property '[ResumableExternalBackupRestoreCheckpoint]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedModelDb/managed_model]'. Error code:[-2147017783] 
+2026-12-08 22:35:57.950|spid74s|Failed to retrieve Property '[InactiveGeoSecondaryDenyConnections]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedReplicatedMasterDb/replicatedmaster]'. Error code:[-2147017783] 
+2026-12-08 22:35:57.940|spid74s|Failed to retrieve Property '[DatabaseInDroppingPhase]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedReplicatedMasterDb/replicatedmaster]'. Error code:[-2147017783] 
+2026-12-08 22:35:57.280|spid79s|Phase end: Available.
+2026-12-08 22:35:57.270|spid79s|Phase start: Available.
+2026-12-08 22:35:56.460|spid79s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F5A65C-0000000200000000-01DD87647D986BC6]
+2026-12-08 22:35:56.400|spid79s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F5A65C-0000000200000000-01DD87647D903639]
+2026-12-08 22:35:56.390|spid78s|Sending MSDTC signal with parameters: { "managedServerName": "sqlmi-milink-multidb-lab", "replicaId": "134412428288524922" }.
+2026-12-08 22:35:56.380|spid74s|Failed to retrieve Property '[RestoreConfiguration]' under Namespace '[fabric:/Worker.CL.WCOW.SQL22/f36649c6c926/SQL.ManagedReplicatedMasterDb/replicatedmaster]'. Error code:[-2147017783] 
+2026-12-08 22:35:56.090|spid74s|Phase end: Available.
+2026-12-08 22:35:56.080|spid74s|Phase start: Available.
+2026-12-08 22:35:55.860|spid74s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F5A65C-0000000200000000-01DD87647D3C0FC3]
+2026-12-08 22:35:55.830|spid74s|AppInstanceId [sqlmi-milink-multidb-lab]. LeaseOrderId [SQLXDB-0000000000000001-01DD876430F5A65C-0000000200000000-01DD87647D38D433]

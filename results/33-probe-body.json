@@ -1,0 +1,3 @@
+{ "properties": { "partnerAvailabilityGroupName": "PROBE-AG", "instanceAvailabilityGroupName": "probe_ag",
+  "partnerEndpoint": "TCP://10.60.1.10:5022", "instanceLinkRole": "Secondary", "failoverMode": "Manual",
+  "seedingMode": "Automatic", "linkMode": "MultiDatabase", "databases": [ {"databaseName":"ProbeDB"} ] } }

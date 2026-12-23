@@ -1,0 +1,7 @@
+== MI: wrong MI AG name (hyphen), run ON SQL MI ==
+35221|Could not process the operation. Always On Availability Groups replica manager is disabled on this instance of SQL Server. Enable Always On Availability Groups, by using the SQL Server Configuration Manager. Then, restart the SQL Server service, and retry the currently operation. For information about how to enable and disable Always On Availability Groups, see SQL Server Books Online.|530065007200760065007200200042006F006F006B00730020004F006E006C0069006E0065002E00
+== MI: version ==
+Microsoft SQL Azure (RTM) - 12.0.2000.8 
+	Nov  2 2026 03:44:38 
+	Copyright (C) 2022 Microsoft Corporation
+

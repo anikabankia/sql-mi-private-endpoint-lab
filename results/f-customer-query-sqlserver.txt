@@ -1,0 +1,15 @@
+== Customer query (as in screenshot): drs.group_id = DAG group_id ==
+Replication group|Database name|Database ID|group_id|replica_id|Sync state|End of log LSN|Last hardened LSN
+-----------------|-------------|-----------|--------|----------|----------|--------------|-----------------
+customer_query_rows
+-------------------
+0
+== Same columns, joined through the internal per-DB groups ==
+Replication group|Database name|Database ID|group_id|replica_id|is_local|Sync state|End of log LSN|Last hardened LSN
+-----------------|-------------|-----------|--------|----------|--------|----------|--------------|-----------------
+lab-sql-ag-dag|LabDB01|5|E0B49B98-4DA2-AD4F-2069-C9A56B126D66|554934B2-1D2E-87E4-B98F-CCCF31D5AAE3|0|SYNCHRONIZED|39000000200800001|39000000201600001
+lab-sql-ag-dag|LabDB02|6|533C1D3B-BB24-2871-73E3-5749BCDA7C7E|0C8A855E-CDDA-0DCA-30CB-93A501BF1009|0|SYNCHRONIZED|39000000177600001|39000000178400001
+lab-sql-ag-dag|LabDB03|7|B1DE55BE-A115-E1A7-C05B-E4776F2354EE|F79FCBD3-31E1-4FFE-ECC7-FA7D6E7D1D09|0|SYNCHRONIZED|39000000196800005|39000000197600001
+fixed_query_rows
+----------------
+3

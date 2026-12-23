@@ -1,0 +1,10 @@
+error_message
+-------------
+multidb_milink_enabled
+----------------------
+1
+TraceFlag|Status|Global|Session
+---------|------|------|-------
+1800|1|1|0
+9567|1|1|0
+12381|1|1|0

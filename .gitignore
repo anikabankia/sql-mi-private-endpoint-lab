@@ -1,0 +1,4 @@
+secrets/
+*.pfx
+*.cer
+.DS_Store

@@ -1,0 +1,37 @@
+== sys.messages 19508 (all languages present) ==
+19508|1033|16|0|'ALTER AVAILABILITY GROUP MODIFY AVAILABILITY GROUP' command failed. Participant availability replica '%.*ls' not found in the distributed availability group '%.*ls'.
+== Neighbouring DAG/participant messages ==
+19501|None of the specified availability groups exist locally. Please check your DDL and make sure there is one availability group exist locally.
+19502|Cannot create a distributed availability replica for availability group '%.*ls'.  An availability replica of the specified availability group already exists on this instance of SQL Server.  Verify that the specified availability group name is correct and unique, then retry the operation.  To remove the existing availability replica, run DROP AVAILABILITY GROUP command.
+19503|Cannot create a distributed availability replica for availability group '%.*ls'.  Local availability group is participating in a distributed availability group as secondary.
+19504|Cannot failover a distributed availability replica for availability group '%.*ls'. Only force failover is supported in this version of SQL Server.
+19505|Cannot initiate a target seeding operation on a non-secondary/forwarder replica for availability group '%.*ls'. Replica state may have changed since we submit the build task.
+19506|Local availability replica for availability group '%.*ls' has not been granted permission to create databases, but has a SEEDING_MODE of AUTOMATIC. Use the ALTER AVAILABILITY GROUP ... GRANT CREATE ANY DATABASE command to allow the creation of databases seeded by the primary availability replica.
+19507|Cannot create a distributed availability replica for availability group '%.*ls'. There is an already existing distributed availability group on top of the same replicas.
+19508|'ALTER AVAILABILITY GROUP MODIFY AVAILABILITY GROUP' command failed. Participant availability replica '%.*ls' not found in the distributed availability group '%.*ls'.
+19509|Cannot create a distributed availability group '%.*ls'. An availability group with the same name already exists.
+19510|Distributed availability group '%.*ls' not found. Rerun the command with an existing distributed availbility group.
+19511|Cannot join distributed availability group '%.*ls'. The local availability group '%.*ls' contains one or more databases. Remove all the databases or create an empty availability group to join a distributed availability group.
+19512|The requested operation only applies to distributed availability group, and is not supported on the specified availability group '%.*ls'. Please make sure you are specifying the correct availability group name.
+19513|Cannot create a distributed availability replica for availability group '%.*ls'. Distributed availability group cannot be built on top of basic local availability group. Please make sure you are specifying the correct local availability group name.
+19514|Failed to wait for primary partner's transport up while starting up secondary remote replica.
+19515|Database partner is missing during database restart.
+19516|Creating Availability Group Listener '%.*ls' in Availability Group '%.*ls' with DISTRIBUTED_NETWORK_NAME option is not supported in non WSFC cluster.
+19517|The specified listener with DNS name, '%.*ls' in Availability Group '%.*ls' is a DISTRIBUTED_NETWORK_NAME listener. Cannot add IP to a DISTRIBUTED_NETWORK_NAME listener.
+19518|The listener port '%.*ls' is in conflict with other Availability Group listeners. Retry the operation with a unique port.
+19519|Failed to set the WSFC cluster resource name to '%.*ls'. The error code is %d. The WSFC service may not be running or may be inaccessible in its current state, or the specified arguments are invalid. For information about this error code, see "System Error Codes" in the Windows Development documentation.
+19520|The DISTRIBUTED_NETWORK_NAME resource name '%.*ls' should match the listener port number but is invalid now. Modify the resource name back to the port number.
+== FORMATMESSAGE(19508) with the expected arguments (what the text should look like) ==
+Error: 19508, Severity: 16, State: 1. (Params:). The error is printed in terse mode because there was error during formatting. Tracing, ETW, notifications etc are skipped.
+
+== DAG group_id and name ==
+LAB-SQL-AG|4C93D6C5-0101-A24E-EFAA-D9C17EDDEE13|0xC5D6934C01014EA2EFAAD9C17EDDEE13|0x4C00410042002D00530051004C002D0041004700
+lab-sql-ag-dag|0145A333-1730-41EA-F969-C85FAC219D31|0x33A345013017EA41F969C85FAC219D31|0x6C00610062002D00730071006C002D00610067002D00640061006700
+== Same mistake but against a DAG name that does not exist ==
+41100|The availability group 'no-such-dag' and/or its local availability replica does not exist.  Verify that the specified availability group name is correct, and that the local availability replica has joined the availability group, then retry the operation.
+== Wrong SQL-side AG name (first participant) ==
+19508|'ALTER AVAILABILITY GROUP MODIFY AVAILABILITY GROUP' command failed. Participant availability replica 'LAB-SQL-AGX' not found in the distributed availability group '???...'.|0x270041004C00540045005200200041005600410049004C004100420049004C004900540059002000470052004F005500500020004D004F004400490046005900200041005600410049004C004100420049004C004900540059002000470052004F00550050002700200063006F006D006D0061006E00640020006600610069006C00650064002E0020005000610072007400690063006900700061006E007400200061007600610069006C006100620069006C0069007400790020007200650070006C00690063006100200027004C00410042002D00530051004C002D00410047005800270020006E006F007400200066006F0075006E006400200069006E002000740068006500200064006900730074007200690062007500740065006400200061007600610069006C006100620069006C006900740079002000670072006F007500700020002700509E0D7E67022E000E002E002E0027002E00
+== Repeat wrong MI AG name 3x: is the garbage stable? ==
+0|72006F007500700020002700509E0D7E67022E000E002E002E0027002E00
+1|72006F007500700020002700509E0D7E67022E000E002E002E0027002E00
+2|72006F007500700020002700509E0D7E67022E000E002E002E0027002E00

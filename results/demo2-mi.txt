@@ -1,0 +1,11 @@
+===== 1. ARTICLE: last hardened LSN (expect 0 rows) =====
+0
+===== 1. CORRECTED: last hardened LSN =====
+lab-sql-ag-dag|LabDB02|SYNCHRONIZED|39000000178400001
+lab-sql-ag-dag|LabDB03|SYNCHRONIZED|39000000197600001
+lab-sql-ag-dag|LabDB01|SYNCHRONIZED|39000000201600001
+3
+===== 2. ARTICLE: link health and latency (expect 0 rows) =====
+0
+===== 2. CORRECTED: link health and latency (rows on the primary) =====
+0
